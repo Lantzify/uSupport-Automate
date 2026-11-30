@@ -86,8 +86,10 @@ public sealed class CreateTicketSettings
 
     [Field(
         Label = "Ticket type",
-        Description = "The ticket type's name (e.g. General question) or ID.",
+        Description = "The ticket type. A binding can give its name (e.g. General question) or ID.",
         SortOrder = 2,
-        SupportsBindings = true)]
+        SupportsBindings = true,
+        EditorUiAlias = "uSupport.Automate.PropertyEditorUi.Picker",
+        EditorConfig = """[{ "alias": "source", "value": "ticket-type" }]""")]
     public string Type { get; set; } = string.Empty;
 }

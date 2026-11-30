@@ -76,8 +76,10 @@ public sealed class ChangeTicketStatusSettings
 
     [Field(
         Label = "Status",
-        Description = "The new status's name (e.g. Resolved) or ID.",
+        Description = "The new status. A binding can give its name (e.g. Resolved) or ID.",
         SortOrder = 1,
-        SupportsBindings = true)]
+        SupportsBindings = true,
+        EditorUiAlias = "uSupport.Automate.PropertyEditorUi.Picker",
+        EditorConfig = """[{ "alias": "source", "value": "ticket-status" }]""")]
     public string Status { get; set; } = string.Empty;
 }
